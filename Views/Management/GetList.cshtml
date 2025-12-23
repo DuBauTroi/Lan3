@@ -1,0 +1,6 @@
+﻿@model IEnumerable<Lan3.Models.Department>
+@foreach (var item in Model)
+{
+    var link = "/GetEmpByDept/" + item.deptid;
+    <a href="@link" class="nav-link">@item.deptname</a>
+}
